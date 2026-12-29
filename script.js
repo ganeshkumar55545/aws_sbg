@@ -138,7 +138,7 @@ ASSOCIATES[0].linkedin = "https://www.linkedin.com/in/sanivarapu-bhavitha-0571b1
 ASSOCIATES[1].name = "Shaik Althaf";
 ASSOCIATES[1].photo = "team/shaik-althaf.jpg";
 ASSOCIATES[1].linkedin = "https://www.linkedin.com/in/shaik-althaf-a86914351?utm_source=share_via&utm_content=profile&utm_medium=member_android";
-ASSOCIATES[2].name = "Gundam Vishnu Vardhan Reddy";
+ASSOCIATES[2].name = "G.Vishnu Vardhan Reddy";
 ASSOCIATES[2].photo = "team/gundam-vishnu-vardhan-reddy.jpg";
 ASSOCIATES[2].linkedin = "https://www.linkedin.com/in/gundam-vishnu-vardhan-reddy-01b158346?utm_source=share_via&utm_content=profile&utm_medium=member_android";
 ASSOCIATES[3].name = "Shaik Suhana";
